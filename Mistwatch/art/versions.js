@@ -1,1 +1,0 @@
-const MIST_IMAGES={"atlas":"be860b59ff09c329","isles":"da0c8d38e8f575c7","legends":"ed9b0427b6daefe4","crew":"ab3c52eddb879d87","voyage":"2c5125a0fe10fb3b","eclipse":"365d43d061dd8cb9","storm":"ea70482d5b2a0bc4"};
